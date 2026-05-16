@@ -1,6 +1,7 @@
 // Signin Page
 
 //Imports 
+
 import {
   KeyboardAvoidingView,
   StyleSheet,
@@ -23,12 +24,12 @@ import { Link } from "expo-router";
 
 
 // Css colors
-const PRIMARY_GREEN = "#65fa1b";
-const BACKGROUND_LIGHT = "#F8F9FA";
-const TEXT_DARK = "#1A1A1A";
-const TEXT_LIGHT = "#7C7C7C";
-const INPUT_BG = "#FFFFFF";
-const BORDER_COLOR = "#E5E7EB";
+export const PRIMARY_GREEN = "#65fa1b";
+export const BACKGROUND_LIGHT = "#F8F9FA";
+export const TEXT_DARK = "#1A1A1A";
+export const TEXT_LIGHT = "#7C7C7C";
+export const INPUT_BG = "#FFFFFF";
+export const BORDER_COLOR = "#E5E7EB";
 
 
 const index = () => {
@@ -163,8 +164,9 @@ const index = () => {
           <View style={styles.footer}>
             <Text style={styles.footerText}>
               Don't have an account?{" "}
-              <Link href="/" style={styles.linkText}>
-                Sign In.
+              <Link href="./signup" style={styles.linkText}>
+                  
+                Sign Up.
               </Link>
             </Text>
             <Link href="/" asChild>
